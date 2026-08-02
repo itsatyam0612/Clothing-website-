@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satyam | Senior Full-Stack Developer & UI/UX Specialist</title>
+  <meta name="description" content="Portfolio of Satyam - Senior Full-Stack Software Engineer specializing in modern web applications, scalable cloud architecture, and intuitive user experiences.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Glow Orbs -->
+  <div class="bg-glow-container">
+    <div class="glow-orb glow-orb-1"></div>
+    <div class="glow-orb glow-orb-2"></div>
+    <div class="glow-orb glow-orb-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-dot"></span>
+        Satyam.dev
+      </a>
+      
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle Theme">
+          <i class="theme-icon fa-solid fa-sun"></i>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-status">
+          <span class="pulse-dot"></span>
+          Available for new opportunities
+        </div>
+
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Satyam</span><br>
+          <span class="typing-text" id="typing-text">Full-Stack Developer</span>
+        </h1>
+
+        <p class="hero-description">
+          Building high-performance, elegant web applications and cloud architectures that solve complex real-world problems with scalable code.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">
+            <span>View My Work</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <span>Let's Connect</span>
+            <i class="fa-regular fa-paper-plane"></i>
+          </a>
+        </div>
+
+        <div class="social-links">
+          <a href="https://github.com/itsatyam0612" target="_blank" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://twitter.com" target="_blank" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="mailto:alex.rivera@example.com" class="social-icon" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="avatar-card">
+          <div class="avatar-img-wrap">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Satyam Profile">
+          </div>
+          <div class="avatar-info">
+            <h3 class="avatar-name">Satyam</h3>
+            <p class="avatar-role">Lead Software Engineer</p>
+            <div class="tech-pills">
+              <span class="tech-pill">TypeScript</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">Node.js</span>
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">AWS</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Decorative Badges -->
+        <div class="floating-badge floating-badge-1">
+          <span class="badge-icon">🚀</span>
+          <div>
+            <div class="badge-text-val">50+ Projects</div>
+            <div class="badge-text-lbl">Completed</div>
+          </div>
+        </div>
+
+        <div class="floating-badge floating-badge-2">
+          <span class="badge-icon">⚡</span>
+          <div>
+            <div class="badge-text-val">6+ Years</div>
+            <div class="badge-text-lbl">Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section & Stats -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="6">0</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="35">0</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="1200">0</div>
+          <div class="stat-label">Git Commits</div>
+        </div>
+      </div>
+
+      <div class="section-title-wrap">
+        <span class="badge">About Me</span>
+        <h2 class="section-title">Crafting digital products with <span class="gradient-text">passion & precision</span></h2>
+        <p class="section-subtitle">A quick overview of my background, philosophy, and professional journey.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>
+            I am a senior full-stack developer with over 6 years of hands-on experience designing and scaling modern web applications. My expertise bridges clean frontend architecture with powerful backend microservices and cloud infrastructure.
+          </p>
+          <p>
+            Whether leading cross-functional engineering teams or architecting pixel-perfect user interfaces, I prioritize clean code principles, performance optimization, and intuitive design patterns.
+          </p>
+          <a href="#contact" class="btn btn-secondary" style="margin-top: 1rem;">
+            <i class="fa-solid fa-download"></i>
+            <span>Download Resume</span>
+          </a>
+        </div>
+
+        <!-- Career Timeline -->
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2022 - Present</div>
+            <h3 class="timeline-title">Lead Software Engineer</h3>
+            <div class="timeline-company">Nexus Tech Systems</div>
+            <p class="timeline-desc">Leading a team of 8 engineers building enterprise SaaS platforms serving 500k+ monthly active users.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2020 - 2022</div>
+            <h3 class="timeline-title">Senior Full-Stack Developer</h3>
+            <div class="timeline-company">Apex Digital Agency</div>
+            <p class="timeline-desc">Architected custom React & Node.js web applications for high-growth startups and fortune 500 clients.</p>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2018 - 2020</div>
+            <h3 class="timeline-title">Frontend Engineer</h3>
+            <div class="timeline-company">Vanguard Media</div>
+            <p class="timeline-desc">Built interactive data visualizations and modern responsive UI components using vanilla JS and Vue.js.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Matrix Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge">Tech Stack</span>
+        <h2 class="section-title">My Technical <span class="gradient-text">Expertise</span></h2>
+        <p class="section-subtitle">Core technologies and frameworks I use to build world-class applications.</p>
+      </div>
+
+      <div class="skills-tabs">
+        <button class="skill-tab active" data-skill-category="all">All Skills</button>
+        <button class="skill-tab" data-skill-category="frontend">Frontend</button>
+        <button class="skill-tab" data-skill-category="backend">Backend</button>
+        <button class="skill-tab" data-skill-category="cloud">Cloud & DevOps</button>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Skill 1 -->
+        <div class="skill-card" data-category="frontend">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-react" style="color: #61dafb;"></i>
+              <span class="skill-name">React / Next.js</span>
+            </div>
+            <span class="skill-percentage">95%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="95%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-card" data-category="frontend">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-js" style="color: #f7df1e;"></i>
+              <span class="skill-name">TypeScript / JavaScript</span>
+            </div>
+            <span class="skill-percentage">92%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="92%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-node-js" style="color: #68a063;"></i>
+              <span class="skill-name">Node.js / Express</span>
+            </div>
+            <span class="skill-percentage">88%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="88%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-card" data-category="backend">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-python" style="color: #3776ab;"></i>
+              <span class="skill-name">Python / Django / FastAPI</span>
+            </div>
+            <span class="skill-percentage">85%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="85%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-card" data-category="cloud">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-aws" style="color: #ff9900;"></i>
+              <span class="skill-name">AWS / Serverless</span>
+            </div>
+            <span class="skill-percentage">82%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="82%"></div>
+          </div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-card" data-category="cloud">
+          <div class="skill-header">
+            <div class="skill-info">
+              <i class="skill-icon fa-brands fa-docker" style="color: #2496ed;"></i>
+              <span class="skill-name">Docker / Kubernetes</span>
+            </div>
+            <span class="skill-percentage">80%</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" data-width="80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge">Featured Work</span>
+        <h2 class="section-title">Selected <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">Explore my recent web apps, SaaS platforms, and open-source software.</p>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="webapp">Web Apps</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="saas">SaaS Tools</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-project-category="webapp">
+          <div class="project-img-wrapper">
+            <img src="assets/dashboard.jpg" alt="AI Web Analytics Dashboard">
+            <div class="project-overlay">
+              <a href="#" class="project-action-btn view-project-detail" data-project-id="1" title="View Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="project-action-btn" title="Source Code"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Web App / AI</span>
+            <h3 class="project-title">AI Web Analytics Dashboard</h3>
+            <p class="project-desc">Real-time web analytics dashboard powered by machine learning algorithms for traffic forecasting and anomaly detection.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Chart.js</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-project-category="fullstack">
+          <div class="project-img-wrapper">
+            <img src="assets/ecommerce.jpg" alt="Luxury E-Commerce Platform">
+            <div class="project-overlay">
+              <a href="#" class="project-action-btn view-project-detail" data-project-id="2" title="View Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="project-action-btn" title="Source Code"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">Full Stack</span>
+            <h3 class="project-title">Luxury E-Commerce Platform</h3>
+            <p class="project-desc">Ultra-fast shopping experience featuring dark mode luxury aesthetics, instant search, and Stripe payment processing.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">GraphQL</span>
+              <span class="tech-tag">Stripe</span>
+              <span class="tech-tag">PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-project-category="saas">
+          <div class="project-img-wrapper">
+            <img src="assets/saas.jpg" alt="Futuristic SaaS Workspace">
+            <div class="project-overlay">
+              <a href="#" class="project-action-btn view-project-detail" data-project-id="3" title="View Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              <a href="#" class="project-action-btn" title="Source Code"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-content">
+            <span class="project-category">SaaS Tool</span>
+            <h3 class="project-title">Futuristic SaaS Workspace</h3>
+            <p class="project-desc">Developer productivity platform with snippet vaults, collaborative whiteboard canvas, and team workflow tools.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">WebSockets</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">MongoDB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="badge">Get In Touch</span>
+        <h2 class="section-title">Let's Build Something <span class="gradient-text">Great Together</span></h2>
+        <p class="section-subtitle">Have a project idea, contract opportunity, or just want to say hi? Drop me a message below!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card-info">
+          <h3 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 1.5rem;">Contact Information</h3>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+            <div>
+              <div class="info-label">Email Address</div>
+              <div class="info-value">
+                alex.rivera@example.com
+                <button class="copy-btn" data-copy="alex.rivera@example.com" title="Copy Email"><i class="fa-regular fa-copy"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="info-label">Phone Number</div>
+              <div class="info-value">
+                +1 (555) 234-5678
+                <button class="copy-btn" data-copy="+15552345678" title="Copy Phone"><i class="fa-regular fa-copy"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="info-label">Location</div>
+              <div class="info-value">San Francisco, CA (Remote Available)</div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-group">
+            <label for="form-name" class="form-label">Your Name</label>
+            <input type="text" id="form-name" class="form-input" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-email" class="form-label">Your Email</label>
+            <input type="email" id="form-email" class="form-input" placeholder="john@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-message" class="form-label">Your Message</label>
+            <textarea id="form-message" class="form-textarea" placeholder="Tell me about your project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">
+            <span>Send Message</span>
+            <i class="fa-regular fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Satyam. Built with HTML5, Vanilla CSS & JavaScript. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+      <div class="modal-img-wrap">
+        <img src="" id="modal-img" alt="Project Image">
+      </div>
+      <div class="modal-body">
+        <span class="project-category" id="modal-category">Category</span>
+        <h2 id="modal-title" style="font-size: 1.8rem; font-weight: 700; margin: 0.5rem 0 1rem;">Project Title</h2>
+        <p id="modal-desc" style="color: var(--text-secondary); font-size: 1rem; line-height: 1.7; margin-bottom: 1.5rem;">Detailed description of the project.</p>
+        
+        <h4 style="margin-bottom: 0.75rem;">Technologies Used</h4>
+        <div class="project-tech-tags" id="modal-tech" style="margin-bottom: 2rem;"></div>
+
+        <div style="display: flex; gap: 1rem;">
+          <a href="#" class="btn btn-primary" target="_blank">
+            <span>Live Demo</span>
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+          <a href="#" class="btn btn-secondary" target="_blank">
+            <span>Source Code</span>
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to Top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript Script -->
+  <script src="main.js"></script>
+</body>
+</html>
